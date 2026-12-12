@@ -699,6 +699,7 @@ function endScreen() {
             <h2>${won ? "You beat Disney to the finish." : "Disney got there first."}</h2>
       ${FINAL.closing.map(l => "<p>" + l + "</p>").join("")}
       <button class="btn" onclick="location.reload()">Play again</button>
+      <a class="btn light" href="${SOURCES_LINK}" target="_blank">Sources & credits</a>
     </div>`;
 }
 

@@ -4,9 +4,13 @@
 const TITLE = "Pocahontas - Who Gets to Tell the Story?";
 const SUBTITLE = "Final Educational Resource for Ethnic Studies";
 
+// Google Doc with our sources and who did what
+const SOURCES_LINK = "https://docs.google.com/document/d/1wFTA83Hv8g3EJZV49z7cVHmErJ2_q_l-jwBapZggeCI/edit?usp=sharing";
+
 // ---------- Intro screen ----------
 
 const ABOUT = [
+  "Disney's Pocahontas (1995) is a prominent depiction of a Native woman in mainstream American culture. Millions of children around the world learned about the Powhatan people from the film.",
   "In 1995, Disney released the film “Pocahontas.” What many forget is that the film is based on a true story which Disney falsely adapts. This game aims to teach about the representation of Indigenous people and how it has changed over time. Has Disney changed? To answer, we will compare to Disney’s more recent film, “Moana” (2016).",
   "How to win: Get to the end of the board before Disney can. Note: While you begin at the start of the board, Disney will start ahead to play on its large influence and advantage.",
 ];
@@ -113,10 +117,11 @@ const CHECKPOINTS = [
       {
         heading: "Racial formation",
         lines: [
-          "Sociologists Michael Omi and Howard Winant say race isn't fixed. Society keeps creating and changing what race means.",
+          "Sociologists Michael Omi and Howard Winant say race is a way of \"making up people\" (105). Racial categories are created and changed over time.",
           "This happens from above (government, schools, media) and from below (communities pushing back).",
-          "A Disney movie seen by millions of kids is a strong force from above. For a lot of people, it's all they know about Pocahontas.",
+          "A Disney movie is a strong force from above.",
         ],
+        quote: { text: "the sociohistorical process by which racial identities are created, lived out, transformed, and destroyed", cite: "Omi & Winant's definition of racial formation, p. 109" },
       },
     ],
     gameName: "True or False",
@@ -156,13 +161,21 @@ const CHECKPOINTS = [
         ],
       },
       {
+        heading: "Elliott: who decides what's \"authentic\"?",
+        lines: [
+          "Alicia Elliott is a Tuscarora (Haudenosaunee) writer. In her memoir A Mind Spread Out on the Ground, she explains how white settlers get to decide what a \"real\" Native person looks like.",
+          "She says the dominant society wants Native people to be the \"genuine artifact\" (152).",
+          "An artifact is an object from the past that sits in a museum. It never changes and never speaks for itself.",
+        ],
+      },
+      {
         heading: "Elliott's \"Ideal Indian\"",
         lines: [
-          "Alicia Elliott is a Tuscarora writer. In her essay \"Not Your Noble Savage,\" she describes the \"Ideal Indian.\"",
-          "The Ideal Indian is calm, wise, close to nature, dressed in traditional clothes, and doesn't ask for anything.",
-          "Settlers like this image because it's harmless. Real Native people asking for land or rights don't fit it, so they get treated like a problem.",
+          "In her essay \"Not Your Noble Savage,\" Elliott describes the \"Ideal Indian\" (quote below). Settlers like this image because it's harmless. It leaves no room for Native people to claim their land or fight for their rights.",
+          "When Elliott's community claimed its land, people reacted with \"moral outrage on par with drowning kittens\" (152).",
+          "Native people also get treated as \"cultural representatives\" who speak for everyone, even though there are hundreds of separate nations. One Disney character ends up standing in for all of them.",
         ],
-        quote: { text: "moral outrage on par with drowning kittens", cite: "Elliott, on how people reacted when her community claimed its land" },
+        quote: { text: "Ideal Indian is stoic, in regalia, and asks for nothing", cite: "Elliott, p. 150" },
       },
       {
         heading: "Beginning: meet Pocahontas",
