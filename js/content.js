@@ -101,18 +101,18 @@ const CHECKPOINTS = [
       {
         heading: "1613 to 1617: What the movie leaves out",
         lines: [
-          "In 1613, Pocahontas would be kidnapped by the English and held for ransom.",
-          "During this time, she would convert to Christianity and be renamed as Rebecca.",
+          "In 1613, Pocahontas would be kidnapped by the English and then held for ransom.",
+          "While held, she would convert to Christianity and be renamed Rebecca.",
           "In 1614, she would marry colonist John Rolfe.",
-          "In 1616, she would be taken to England as proof to investors that the colony were assimilating Native people to be \“civilized.\”",
+          "In 1616, she would be taken to England as proof that the colony were successful in converting Native people to be \“civilized.\”",
         ],
       },
       {
         heading: "Why make this movie in 1995?",
         lines: [
-          "The year 1992 marked the 500th anniversary of Christopher Columbus’ arrival to the Americas, a celebration which Native groups protested.",
-          "In the same year, Berkeley became the first city in the United States to replace Columbs Day with Indigenous Peoples Day.",
-          "Because of this event, Disney wanted to make a heroine that was diverse, peaceful, and not too critical of America’s \“origins.\”",
+          "1992 marked the 500th anniversary of Christopher Columbus’ arrival to the Americas, a which was a celebration that Native groups protested.",
+          "Disney would make the film in 1995. And while they attempted to make an inclusive film, the main purpose was to make money likely because of how recent the anniversary (Samsonova).",
+          "Fun fact: Berkeley was the first city in the United States that replaced Columbus Day with Indigenous Peoples Day!",
         ],
       },
       {
