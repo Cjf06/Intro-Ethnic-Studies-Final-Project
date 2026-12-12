@@ -1,8 +1,8 @@
 // All the text in the game is in this file.
 // game.js reads these variables. Edit text here, not in game.js.
 
-const TITLE = "Who Tells the Story?";
-const SUBTITLE = "Disney, Pocahontas, and Indigenous Representation";
+const TITLE = "Pocahontas - Who Gets to Tell the Story?";
+const SUBTITLE = "Final Educational Resource for Ethnic Studies";
 
 // ---------- Intro screen ----------
 
