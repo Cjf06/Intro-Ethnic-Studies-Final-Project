@@ -1,0 +1,397 @@
+// All the text in the game is in this file.
+// game.js reads these variables. Edit text here, not in game.js.
+
+const TITLE = "Who Tells the Story?";
+const SUBTITLE = "Disney, Pocahontas, and Indigenous Representation";
+
+// ---------- Intro screen ----------
+
+const ABOUT = [
+  "Pocahontas was a real Powhatan girl. In 1995 Disney turned her life into a love story.",
+  "Race Disney to the end of the board. Disney starts ahead, because it has the money and the movie theaters.",
+];
+
+const HOW_TO_PLAY = [
+  "Roll, move, and deal with the space you land on.",
+  "Every checkpoint has a short lesson and then a mini-game. Read the lesson, because the questions after it are based on it.",
+  "Question spaces: play it safe or take a risk.",
+  "Counter-story spaces: move ahead now, or save it as a shield to block Disney.",
+];
+
+const TERMS = [
+  ["Indigenous / Native", "The original peoples of a land."],
+  ["Powhatan", "The group of tribes in Virginia led by Pocahontas's father."],
+  ["Representation", "How a group is shown in media, and who decides."],
+  ["Stereotype", "A simple, repeated image of a group."],
+];
+
+// ---------- Board ----------
+// start, cp = checkpoint, end = last checkpoint
+// q = question, disney = Disney card, counter = counter-story, idea = key idea question, blank = nothing
+
+const BOARD = [
+  "start", "cp",
+  "q", "disney", "q", "counter", "idea", "blank", "disney", "q", "idea", "counter", "q",
+  "cp",
+  "disney", "q", "idea", "blank", "counter", "q", "disney", "idea", "q", "blank", "disney", "q",
+  "cp",
+  "q", "disney", "idea", "counter", "q", "blank", "disney", "idea", "q", "counter", "disney", "q",
+  "end",
+];
+
+const TILE_PICS = {
+  start: "",
+  q: "❓",
+  disney: "🏰",
+  counter: "📖",
+  idea: "💡",
+  blank: "",
+  end: "🎤",
+};
+const CHECKPOINT_PICS = ["📜", "🎞️", "🌊"];
+
+const DISNEY_HEAD_START = 10;
+const DISNEY_MAX_ROLL = 3; // Disney rolls 1-3 each turn
+
+// Question spaces
+const SAFE_MOVE = 1;    // safe: right = +1
+const RISKY_MOVE = 3;   // risky: right = +3
+const RISKY_LOSS = -2;  // risky: wrong = back 2
+
+// ---------- Key ideas (earned at checkpoints) ----------
+
+const IDEAS = {
+  record: { name: "The real history", desc: "What actually happened to Pocahontas, not the movie version." },
+  formation: { name: "Racial formation", desc: "Omi & Winant: society keeps creating and changing what race means. Movies are part of that." },
+  ideal: { name: "The Ideal Indian", desc: "Elliott: the calm, nature-loving Native person who asks for nothing." },
+  other: { name: "The Other", desc: "Said: the West makes up an image of other cultures and speaks for them." },
+  playing: { name: "Playing Indian", desc: "Deloria: non-Native people using Native identity for fun or profit." },
+  control: { name: "Advice vs. control", desc: "Giving advice isn't the same as having the final say." },
+};
+
+// ---------- Checkpoints 1-3 ----------
+// Each checkpoint: a lesson (a few short pages), then a mini-game, then a short takeaway.
+// To add a picture to a lesson page: image: "images/filename.jpg"
+
+const CHECKPOINTS = [
+  {
+    title: "The real Pocahontas",
+    lesson: [
+      {
+        heading: "Who she was",
+        lines: [
+          "She was born around 1596. Her real names were Amonute and Matoaka. \"Pocahontas\" was a childhood nickname.",
+          "Her father, Wahunsenaca, was the paramount chief of the Powhatan, a group of about 30 tribes in what's now eastern Virginia.",
+          "The English called him \"Powhatan\" and called his land Virginia. His people called it Tsenacommacah.",
+        ],
+      },
+      {
+        heading: "1607: The English arrive",
+        lines: [
+          "In 1607, about 100 English colonists built Jamestown on Powhatan land. Pocahontas was about 10 or 11.",
+          "Later that year, colonist John Smith was captured. He later claimed Pocahontas threw herself over him to save his life.",
+          "Historian Camilla Townsend doubts it happened the way he told it. Smith only told the story years later, after she was famous.",
+        ],
+      },
+      {
+        heading: "1613 to 1617: What the movie leaves out",
+        lines: [
+          "1613: The English kidnapped Pocahontas and held her for ransom.",
+          "While she was held, she converted to Christianity, was renamed Rebecca, and in 1614 married colonist John Rolfe.",
+          "1616: She was taken to England to show investors that the colony was \"civilizing\" Native people.",
+          "1617: As she was about to sail home, she got sick and died in England. She was about 21.",
+        ],
+      },
+      {
+        heading: "Why make this movie in 1995?",
+        lines: [
+          "1992 was the 500th anniversary of Columbus landing in the Americas. Native groups protested the celebrations.",
+          "That year, Berkeley became the first U.S. city to replace Columbus Day with Indigenous Peoples Day.",
+          "Disney wanted a heroine for the moment: diverse, peaceful, and not too critical of how America started.",
+        ],
+      },
+      {
+        heading: "Racial formation",
+        lines: [
+          "Sociologists Michael Omi and Howard Winant say race isn't fixed. Society keeps creating and changing what race means.",
+          "This happens from above (government, schools, media) and from below (communities pushing back).",
+          "A Disney movie seen by millions of kids is a strong force from above. For a lot of people, it's all they know about Pocahontas.",
+        ],
+      },
+    ],
+    gameName: "True or False",
+    gameIntro: "True or false? You get 8 seconds for each one.",
+    game: {
+      type: "sort",
+      seconds: 8,
+      labels: ["False", "True"],
+      items: [
+        { text: "\"Pocahontas\" was her real name.", answer: 0, why: "It was a nickname. Her names were Amonute and Matoaka." },
+        { text: "She was about 10 or 11 when Jamestown was built.", answer: 1, why: "Disney made her a grown woman." },
+        { text: "John Smith wrote about her saving him right after it happened.", answer: 0, why: "He told the story years later, after she was famous." },
+        { text: "The English held her for ransom in 1613.", answer: 1, why: "The movie leaves this out." },
+        { text: "Pocahontas married John Smith.", answer: 0, why: "She married John Rolfe in 1614." },
+        { text: "She was renamed Rebecca after converting to Christianity.", answer: 1, why: "This happened while she was being held by the English." },
+        { text: "She went back to Virginia and lived to old age.", answer: 0, why: "She died in England in 1617, around age 21." },
+        { text: "Her father's people called their land Virginia.", answer: 0, why: "They called it Tsenacommacah. Virginia was the English name." },
+        { text: "Berkeley was the first U.S. city to replace Columbus Day with Indigenous Peoples Day.", answer: 1, why: "It did it in 1992." },
+        { text: "Omi & Winant say race is a fixed, biological category.", answer: 0, why: "They say society keeps creating and changing it." },
+      ],
+    },
+    takeaway: [
+      "Most of what people \"know\" about Pocahontas comes from the movie, not history.",
+    ],
+    ideas: ["record", "formation"],
+  },
+
+  {
+    title: "The movie",
+    lesson: [
+      {
+        heading: "The movie",
+        lines: [
+          "Disney's Pocahontas came out in June 1995. It was Disney's first animated movie about a real person.",
+          "In the movie, Pocahontas is a grown woman who falls in love with John Smith and stops a war between her people and the English.",
+          "The Powhatan Nation said the movie \"distorts history beyond recognition.\"",
+        ],
+      },
+      {
+        heading: "Elliott's \"Ideal Indian\"",
+        lines: [
+          "Alicia Elliott is a Tuscarora writer. In her essay \"Not Your Noble Savage,\" she describes the \"Ideal Indian.\"",
+          "The Ideal Indian is calm, wise, close to nature, dressed in traditional clothes, and doesn't ask for anything.",
+          "Settlers like this image because it's harmless. Real Native people asking for land or rights don't fit it, so they get treated like a problem.",
+        ],
+        quote: { text: "moral outrage on par with drowning kittens", cite: "Elliott, on how people reacted when her community claimed its land" },
+      },
+      {
+        heading: "Beginning: meet Pocahontas",
+        lines: [
+          "We first see her on a cliff with the wind in her hair. She talks to animals and to Grandmother Willow, a talking tree.",
+          "She's drawn as a grown woman with a model's body, even though the real Pocahontas was about 11.",
+          "She's wise, peaceful, and one with nature. She fits Elliott's Ideal Indian almost perfectly.",
+        ],
+      },
+      {
+        heading: "Middle: \"Savages\" and the rescue",
+        lines: [
+          "In the song \"Savages,\" both sides call each other savages. That makes it look like both sides were equally to blame, even though the English were the ones invading.",
+          "Pocahontas saves Smith because she loves him. Scholar Rayna Green calls this the \"Princess\" stereotype: a Native woman is \"good\" when she helps a white man.",
+          "Edward Said wrote that the West makes up an image of the \"Other\" and then speaks for them. Disney had no Powhatan writers, but decided how Powhatan people talk and act.",
+        ],
+      },
+      {
+        heading: "End: she stays",
+        lines: [
+          "Smith gets shot and sails home to England. Pocahontas stays behind with her people.",
+          "She asks for nothing, and the English and the Powhatan seem to be at peace.",
+          "The kidnapping, her conversion, and her death at 21 are all left out.",
+        ],
+      },
+    ],
+    gameName: "Connections",
+    gameIntro: "Sort the 16 words into 4 groups of 4. The groups are: Elliott's Ideal Indian, only in the movie, what really happened, and writers from this game. You get 4 mistakes.",
+    game: {
+      type: "connections",
+      mistakes: 4,
+      groups: [
+        { name: "Elliott's Ideal Indian", words: ["Calm", "Close to nature", "Traditional clothes", "Asks for nothing"] },
+        { name: "Only in the movie", words: ["Talking tree", "Grown woman", "Smith gets shot", "Falls in love"] },
+        { name: "What really happened", words: ["Kidnapped", "Renamed Rebecca", "Taken to England", "Died at 21"] },
+        { name: "Writers from this game", words: ["Elliott", "Said", "Green", "Townsend"] },
+      ],
+    },
+    takeaway: [
+      "Disney's Pocahontas is the Ideal Indian and Green's \"Princess\" at the same time.",
+    ],
+    ideas: ["ideal", "other"],
+  },
+
+  {
+    title: "After the movie, and Moana",
+    lesson: [
+      {
+        heading: "Selling Pocahontas",
+        lines: [
+          "1998: Disney put out a sequel, Pocahontas II: Journey to a New World, where she goes to England and falls for John Rolfe.",
+          "She became part of the Disney Princess brand and was sold as dolls, costumes, and theme park characters.",
+          "Historian Philip Deloria calls this \"playing Indian\": non-Native people using Native identity for fun, identity, or money.",
+        ],
+      },
+      {
+        heading: "Moana (2016)",
+        lines: [
+          "Twenty years later, Disney made Moana, about a girl from the Pacific Islands.",
+          "This time Disney formed the Oceanic Story Trust, a group of Pacific Islander experts who gave feedback on the movie.",
+          "Most of the voice cast was Pacific Islander, and Moana is a leader who goes after what she wants.",
+        ],
+      },
+      {
+        heading: "What didn't change",
+        lines: [
+          "Scholar Ida Yoshinaga argues the experts helped, but Disney still wrote the script, made the final decisions, and kept the profits.",
+          "In 2016 Disney sold a Maui Halloween costume: a full-body brown \"skin\" suit with tattoos. Pacific Islanders called it brownface, and Disney pulled it.",
+          "Moana is still shown as deeply tied to the ocean and her ancestors. Some critics ask if that's a newer version of the same nature image.",
+        ],
+      },
+      {
+        heading: "The money",
+        lines: [
+          "Every version of these stories makes Disney money: tickets, sequels, toys, costumes, and remakes.",
+          "Disney released Moana 2 in 2024 and a live-action Moana in 2026.",
+          "Next game: guess which movies made more.",
+        ],
+      },
+    ],
+    gameName: "Higher or Lower",
+    gameIntro: "Worldwide box office. Is the next movie higher or lower?",
+    game: {
+      type: "higherlower",
+      items: [
+        { name: "Pocahontas (1995)", amount: 346, label: "$346 million" },
+        { name: "Moana (2016)", amount: 687, label: "$687 million" },
+        { name: "Moana 2 (2024)", amount: 1059, label: "$1.06 billion" },
+        { name: "Live-action Moana (2026)", amount: 324, label: "$324 million" },
+      ],
+      after: "Better representation, same company getting paid.",
+    },
+    game2Name: "Advice or Control",
+    game2Intro: "Round 2: Who did this on Moana? Advice means the Pacific Islander experts. Control means Disney. You get 8 seconds each.",
+    game2: {
+      type: "sort",
+      seconds: 8,
+      labels: ["Advice", "Control"],
+      items: [
+        { text: "Gave feedback on Maui's design.", answer: 0, why: "The experts could suggest changes, not make them." },
+        { text: "Approved the final script.", answer: 1, why: "The final say stayed with Disney." },
+        { text: "Decided which toys and costumes to sell.", answer: 1, why: "Including the Maui costume." },
+        { text: "Pointed out cultural mistakes in early drafts.", answer: 0, why: "Disney could take the notes or not." },
+        { text: "Kept the money from ticket sales.", answer: 1, why: "Yoshinaga's main point." },
+        { text: "Decided to pull the Maui costume.", answer: 1, why: "Pacific Islanders complained, but Disney made the call." },
+        { text: "Suggested changes to songs and dances.", answer: 0, why: "Notes, not ownership." },
+      ],
+    },
+    takeaway: [
+      "Moana looks a lot better than Pocahontas. But Disney still had the final say and kept the money.",
+    ],
+    ideas: ["playing", "control"],
+  },
+];
+
+// ---------- Final checkpoint ----------
+
+const FINAL = {
+  title: "The pitch",
+  lesson: [
+    {
+      heading: "A counter-story",
+      lines: [
+        "In 1995 the Powhatan Nation said Disney turned down their offers to help make the movie accurate.",
+        "The Mattaponi, one of the Powhatan tribes, kept their own oral history of Pocahontas, passed down for generations.",
+        "In 2007 it was published as The True Story of Pocahontas: The Other Side of History, by Linwood \"Little Bear\" Custalow and Angela \"Silver Star\" Daniel.",
+      ],
+    },
+    {
+      heading: "Can Disney get it right?",
+      lines: [
+        "Disney has improved: Native and Pacific Islander actors, cultural advisers, and stronger heroines.",
+        "But Disney still decides what story gets told, who tells it, and who makes money from it.",
+        "Our argument: what's on screen has changed more than who holds the power.",
+      ],
+    },
+  ],
+  pitchIntro: "Disney wants to remake Pocahontas. Pick the right key idea card for each part of your pitch. Each right card moves Disney back 2.",
+  pitch: [
+    { q: "\"Start with what really happened, not the romance.\"", answer: "record" },
+    { q: "\"Let her be a real person with her own wants, not a calm symbol of nature.\"", answer: "ideal" },
+    { q: "\"No costumes and toys of her culture.\"", answer: "playing" },
+    { q: "\"Powhatan people get the final say, not just a chance to give notes.\"", answer: "control" },
+    { q: "\"Remember that this movie will shape how millions of kids think about Native people.\"", answer: "formation" },
+  ],
+  win: "You beat Disney to the end. In real life, Disney's head start is a lot bigger than 10 spaces.",
+  lose: "Disney got there first. That's usually how it goes: Disney's version reaches more people than the real history.",
+  choice: {
+    q: "Last question: who should tell Pocahontas's story?",
+    options: [
+      { text: "Disney, with better advisers", reply: "Better advice helps, but Disney would still have the final say." },
+      { text: "Nobody. Leave it alone.", reply: "The 1995 version is already everywhere. Staying quiet leaves it as the main story." },
+      { text: "Powhatan people themselves", reply: "That's our answer. The Mattaponi already published their own version in 2007." },
+    ],
+  },
+  closing: [
+    "Disney's Native characters look better than they did in 1995.",
+    "But Disney still decides the story, and still profits from it.",
+    "Next time you watch a movie about real people, ask: Who made this? Who profits?",
+  ],
+};
+
+// ---------- Space cards ----------
+// One set for each part of the board (after checkpoint 1, 2, and 3).
+// Cards are used in order and start over if they run out.
+
+const CARDS = [
+  // after checkpoint 1
+  {
+    questions: [
+      { q: "What did the Powhatan call their land?", options: ["Virginia", "Tsenacommacah", "Jamestown", "Wahunsenaca"], answer: 1 },
+      { q: "Why was Pocahontas taken to England in 1616?", options: ["To marry John Smith", "To show investors the colony was \"civilizing\" Native people", "To meet the king for a peace treaty", "To go to school"], answer: 1 },
+      { q: "When did John Smith tell the story of Pocahontas saving him?", options: ["The day it happened", "Years later, after she was famous", "He never told it", "In a letter to her father"], answer: 1 },
+      { q: "How old was Pocahontas when she died?", options: ["About 11", "About 21", "About 35", "About 60"], answer: 1 },
+    ],
+    disney: [
+      { title: "Opening weekend", text: "Pocahontas hits theaters in June 1995.", move: 3 },
+      { title: "Two Oscars", text: "The movie wins Oscars for its music and for the song \"Colors of the Wind.\"", move: 2 },
+    ],
+    counter: [
+      { title: "The Powhatan Nation speaks", text: "Chief Roy Crazy Horse says Disney turned down the Powhatan Nation's offers to help.", move: 2 },
+      { title: "Smith's story changed", text: "John Smith's first account of his capture doesn't mention Pocahontas saving him at all.", move: 2 },
+    ],
+    ideas: [
+      { q: "Millions of kids learn what \"Native American\" means from one Disney movie. Which idea?", answer: "formation" },
+      { q: "A tourist says Pocahontas and Smith were a real couple. Which idea proves them wrong?", answer: "record" },
+    ],
+  },
+  // after checkpoint 2
+  {
+    questions: [
+      { q: "Why is it a problem that both sides sing \"Savages\" at each other?", options: ["It's too violent for kids", "It makes the invasion look like both sides were equally to blame", "It's historically accurate", "It makes the English look bad"], answer: 1 },
+      { q: "What is Rayna Green's \"Princess\" stereotype?", options: ["A Native woman who is \"good\" because she helps a white man", "A Native woman who becomes a queen", "Any Disney princess", "A Native woman who fights the English"], answer: 0 },
+      { q: "According to Elliott, why do settlers like the Ideal Indian?", options: ["It's historically accurate", "It doesn't ask for land or rights", "Native people came up with it", "It comes from a famous movie"], answer: 1 },
+      { q: "Who is Grandmother Willow?", options: ["Pocahontas's real grandmother", "A talking tree made up for the movie", "A Powhatan leader", "John Smith's mother"], answer: 1 },
+    ],
+    disney: [
+      { title: "Pocahontas II", text: "A 1998 sequel sends her to England with John Rolfe.", move: 2 },
+      { title: "Disney Princess", text: "She joins the Disney Princess lineup.", move: 3 },
+      { title: "Halloween", text: "Pocahontas costumes fill the stores.", move: 2 },
+    ],
+    counter: [
+      { title: "\"The Pocahontas Perplex\"", text: "Rayna Green called out the Princess stereotype in 1975, twenty years before the movie.", move: 2 },
+    ],
+    ideas: [
+      { q: "A Native character is wise, peaceful, and never asks for anything. Which idea?", answer: "ideal" },
+      { q: "A studio with no Powhatan writers decides how Powhatan people talk and act. Which idea?", answer: "other" },
+    ],
+  },
+  // after checkpoint 3
+  {
+    questions: [
+      { q: "What was the Oceanic Story Trust?", options: ["Pacific Islander experts who gave feedback on Moana", "The company that made Moana", "A charity paid for by Moana", "Moana's voice cast"], answer: 0 },
+      { q: "According to Yoshinaga, what did Disney keep control of on Moana?", options: ["Only the music", "The script, final decisions, and profits", "Nothing, the experts were in charge", "Only the toys"], answer: 1 },
+      { q: "Why did Disney pull the Maui costume?", options: ["It didn't sell", "Pacific Islanders called it brownface", "It cost too much to make", "Maui got cut from the movie"], answer: 1 },
+      { q: "What does Deloria mean by \"playing Indian\"?", options: ["Native actors in movies", "Non-Native people using Native identity for fun or profit", "A kids' game", "Native people dancing at powwows"], answer: 1 },
+    ],
+    disney: [
+      { title: "Moana", text: "A 2016 hit around the world.", move: 3 },
+      { title: "Moana 2", text: "The 2024 sequel passes $1 billion.", move: 3 },
+      { title: "The remake", text: "Live-action Moana hits theaters in 2026.", move: 2 },
+    ],
+    counter: [
+      { title: "The Mattaponi version", text: "In 2007 the Mattaponi, one of the Powhatan tribes, publish their own history of Pocahontas.", move: 2 },
+      { title: "Pacific Islanders push back", text: "People call the Maui costume brownface, and Disney pulls it.", move: 2 },
+    ],
+    ideas: [
+      { q: "A store sells a \"Native princess\" Halloween costume. Which idea?", answer: "playing" },
+      { q: "Experts gave notes, but the studio made the final call. Which idea?", answer: "control" },
+    ],
+  },
+];
