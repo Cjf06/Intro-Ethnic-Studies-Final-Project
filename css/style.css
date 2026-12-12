@@ -345,3 +345,5 @@ button.idea-card:hover { border-color: #6a5aa6; transform: translateY(-3px); }
   filter: grayscale(1);
   opacity: 0.3;
 }
+
+a.btn { display: inline-block; text-decoration: none; }
