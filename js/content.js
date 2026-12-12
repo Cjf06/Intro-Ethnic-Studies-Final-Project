@@ -181,8 +181,8 @@ const CHECKPOINTS = [
       {
         heading: "Elliott's \"Cultural Representative\"",
         lines: [
-          "Native writers face a double standard, and this is further shown through Elliott’s own characters being criticized for not being \“Indian enough\” (Elliott 25). White writers are never asked to represent all white people. Native writers are expected to act as a \“cultural representative.\”"
-          "Although Indigenous peoples endure a collective experience of histories of colonization and land dispossession, there are many groups with distinct cultures, languages, and identities."
+          "Native writers face a double standard, and this is further shown through Elliott’s own characters being criticized for not being \“Indian enough\” (Elliott 25). White writers are never asked to represent all white people. Native writers are expected to act as a \“cultural representative.\”",
+          "Although Indigenous peoples endure a collective experience of histories of colonization and land dispossession, there are many groups with distinct cultures, languages, and identities.",
           "Despite Pocahontas’ death, she is forced to become the face of all Native women in American culture."
         ],
         },
