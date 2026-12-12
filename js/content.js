@@ -151,14 +151,14 @@ const CHECKPOINTS = [
   },
 
   {
-    title: "The movie",
+    title: "The Movie",
     lesson: [
       {
-        heading: "The movie",
+        heading: "The Movie",
         lines: [
-          "Disney's Pocahontas came out in June 1995. It was Disney's first animated movie about a real person.",
-          "In the movie, Pocahontas is a grown woman who falls in love with John Smith and stops a war between her people and the English.",
-          "The Powhatan Nation said the movie \"distorts history beyond recognition.\"",
+          "Released in June of 1995, Disney's Pocahontas was the first animated film about a real person.",
+          "In the film, Pocahontas is a grown woman who falls in love with John Smith and has to prevent a war between her people and the English from occuring.",
+          "The Powhatan Nation believes that the movie \"changes important historical details and presents a romanticized version of events that does not accurately represent Pocahontas or her people.\"",
         ],
       },
       {
