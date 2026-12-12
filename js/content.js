@@ -205,25 +205,25 @@ const CHECKPOINTS = [
       {
         heading: "Beginning: Meet Pocahontas",
         lines: [
-          "We first see her on a cliff with the wind in her hair. She talks to animals and to Grandmother Willow, a talking tree.",
-          "She's drawn as a grown woman with a model's body, even though the real Pocahontas was about 11.",
-          "She's wise, peaceful, and one with nature. She fits Elliott's Ideal Indian almost perfectly.",
+          "When we first see Pocahontas in the film, she is presented on a cliff with wind flowing at her hair. Here we see her talking to animals and a talking tree named Grandmother Willow.",
+          "It should immediately be noted that despite the real Pocahontas being 11, the film depicts her as a stylized grown woman.",
+          "Pocahontas’ characteristics throughout this sequence highlight qualities that relate to Elliot’s \”ideal Indian,’\ being shown to be wise, peaceful, and having a strong connection to nature.",
         ],
       },
       {
         heading: "Middle: \"Savages\" and the rescue",
         lines: [
-          "In the song \"Savages,\" both sides call each other savages. That makes it look like both sides were equally to blame, even though the English were the ones invading.",
-          "Pocahontas saves Smith because she loves him. Scholar Rayna Green calls this the \"Princess\" stereotype: a Native woman is \"good\" when she helps a white man.",
-          "Edward Said wrote that the West makes up an image of the \"Other\" and then speaks for them. Disney had no Powhatan writers, but decided how Powhatan people talk and act.",
+          "In the song \"Savages,\" both sides are preparing for war and are calling each other savages. This sequence gives the impression that both sides had an equal role but this is false as it was the English who invaded.",
+          "Before Smith could be executed, Pocahontas jumps in to saves him out of her love for him. Scholar Rayna Green claims that this falls under the \"Princess\" stereotype in which a Native woman is \"good\" when she helps a white man.",
+          "Edward Said explains in \”Orientalism\” that the West forms the image of an \"Other\" in order to speak for them. When Disney was making the film, they had no Powhatan writers but they still decided how to portray the Powhatan people, similar to Said’s argument.",
         ],
       },
       {
         heading: "End: She stays",
         lines: [
-          "Smith gets shot and sails home to England. Pocahontas stays behind with her people.",
-          "She asks for nothing, and the English and the Powhatan seem to be at peace.",
-          "The kidnapping, her conversion, and her death at 21 are all left out.",
+          "After Smith gets shot, he sails back to England while Pocahontas stays behind with her people.",
+          "Like Elliot’s \”Ideal Indian,\” she does not ask for anything and the film ends with the English and the Powhatan seemingly being at peace.",
+          "It is important to recognize that the kidnapping of Pocahontas, her conversion to Christianity, and her death at 21 are omitted from the film.",
         ],
       },
     ],
