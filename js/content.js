@@ -13,7 +13,7 @@ const ABOUT = [
 
 const HOW_TO_PLAY = [
   "Roll the die and you will move how many spaces the die lands on.",
-  "Whenever you land on a checkpoint, you will be presented with a short lesson followed by a mini-game that is based on the information shown. Each answer you get correct influences how many spaces Disney has to return to",
+  "Whenever you land on a checkpoint, you will be presented with a short lesson followed by a mini-game that is based on the information shown. Each answer you get correct influences how many spaces Disney has to return to.",
   "Question Spaces will quiz you and allow you to progress on the board. You can either move safely to the next space or take a risk. Mess up and you’ll return a few spaces.",
   "Counter-Story Spaces give you the opportunity to move a space or save it as a shield to block Disney from moving.",
 ];
