@@ -68,7 +68,7 @@ const RISKY_LOSS = -2;  // risky: wrong = back 2
 
 const IDEAS = {
   record: { name: "The Real History", desc: "Exploring what actually happened to Pocahontas and not the movie falsely narrates." },
-  formation: { name: "Racial Formation", desc: "Concept by Omi & Winant that society keeps creating and changing what race means." },
+  formation: { name: "Racial Formation", desc: "Concept by Omi & Winant that claims society keeps creating and changing what race means." },
   ideal: { name: "The Ideal Indian", desc: "Term by Elliott which is defined as the calm, nature-loving Native person who asks for nothing." },
   other: { name: "The Other", desc: "Term by Said where the West makes up an image of other cultures and speaks for them." },
   playing: { name: "Playing Indian", desc: "Concept by Deloria where non-Native people use Native identity as entertainment or profit." },
