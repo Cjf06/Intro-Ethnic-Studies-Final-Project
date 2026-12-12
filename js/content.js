@@ -67,12 +67,12 @@ const RISKY_LOSS = -2;  // risky: wrong = back 2
 // ---------- Key ideas (earned at checkpoints) ----------
 
 const IDEAS = {
-  record: { name: "The real history", desc: "What actually happened to Pocahontas, not the movie version." },
-  formation: { name: "Racial formation", desc: "Omi & Winant: society keeps creating and changing what race means. Movies are part of that." },
-  ideal: { name: "The Ideal Indian", desc: "Elliott: the calm, nature-loving Native person who asks for nothing." },
-  other: { name: "The Other", desc: "Said: the West makes up an image of other cultures and speaks for them." },
-  playing: { name: "Playing Indian", desc: "Deloria: non-Native people using Native identity for fun or profit." },
-  control: { name: "Advice vs. control", desc: "Giving advice isn't the same as having the final say." },
+  record: { name: "The Real History", desc: "Exploring what actually happened to Pocahontas and not the movie falsely narrates." },
+  formation: { name: "Racial Formation", desc: "Concept by Omi & Winant that society keeps creating and changing what race means." },
+  ideal: { name: "The Ideal Indian", desc: "Term by Elliott which is defined as the calm, nature-loving Native person who asks for nothing." },
+  other: { name: "The Other", desc: "Term by Said where the West makes up an image of other cultures and speaks for them." },
+  playing: { name: "Playing Indian", desc: "Concept by Deloria where non-Native people use Native identity as entertainment or profit." },
+  control: { name: "Advice vs. Control", desc: "The idea that there is a difference between giving advice and having the final say." },
 };
 
 // ---------- Checkpoints 1-3 ----------
