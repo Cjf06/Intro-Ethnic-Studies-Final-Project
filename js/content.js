@@ -179,7 +179,31 @@ const CHECKPOINTS = [
         quote: { text: "Ideal Indian is stoic, in regalia, and asks for nothing", cite: "Elliott, p. 150" },
       },
       {
-        heading: "Beginning: meet Pocahontas",
+        heading: "Elliott's \"Cultural Representative\"",
+        lines: [
+          "Native writers face a double standard, and this is further shown through Elliott’s own characters being criticized for not being \“Indian enough\” (Elliott 25). White writers are never asked to represent all white people. Native writers are expected to act as a \“cultural representative.\”"
+          "Although Indigenous peoples endure a collective experience of histories of colonization and land dispossession, there are many groups with distinct cultures, languages, and identities."
+          "Despite Pocahontas’ death, she is forced to become the face of all Native women in American culture."
+        ],
+        },
+      {
+        heading: "\"Cultural Representative\" Continued",
+        lines: [
+          "Non-Native people are only supportive of Native identity when they are dressing up as Native people during halloween or attending Powwows. They want \“Indianness, not Indians\” (Deloria 90).",
+          "This is further demonstrated through Pocahontas costumes. Disney sells her image as dolls and costumes.",
+          "People can buy and wear her image without learning anything about the Powhatan people and Powhatan people never agreed to this representation or were compensated.",
+        ],
+        },
+      {
+        heading: "Edward Said's \"Orientalism\"",
+        lines: [
+          "In Orientalism, Edward Said looks at how Europe imagined \“the Orient.\” He states that the Orient \“is not an inert fact of nature\” (Said 4). The West built the idea of the Orient with its own \“tradition of thought, imagery, and vocabulary\” (Said 5). Disney’s Pocahontas is similar to the Disney princess, Pocahontas’ narrative was created by English colonists.",
+          "Said discusses a French writer Flaubert, who wrote about an Egyptian woman named Kuchuk Hanem. He explains that \“she never spoke of herself, she never represented her emotions, presence, or history. He spoke for and represented her\” (Said 6). Flaubert could do that because he was \"foreign, comparatively wealthy, male\” (Said 6).",
+          "John Smith’s retelling of the rescue story in 1624 after she’d passed away and couldn’t refute his claims is similar. Then Disney retold the same story again in 1995 through the film. This showcases a pattern where the more dominant and powerful group is able to represent and tell history about the less powerful or minority group.",
+        ],
+      },
+      {
+        heading: "Beginning: Meet Pocahontas",
         lines: [
           "We first see her on a cliff with the wind in her hair. She talks to animals and to Grandmother Willow, a talking tree.",
           "She's drawn as a grown woman with a model's body, even though the real Pocahontas was about 11.",
@@ -195,11 +219,27 @@ const CHECKPOINTS = [
         ],
       },
       {
-        heading: "End: she stays",
+        heading: "End: She stays",
         lines: [
           "Smith gets shot and sails home to England. Pocahontas stays behind with her people.",
           "She asks for nothing, and the English and the Powhatan seem to be at peace.",
           "The kidnapping, her conversion, and her death at 21 are all left out.",
+        ],
+      },
+      {
+        heading: "Connection to \"Playing Indian\"",
+        lines: [
+          "In Playing Indian, historian Philip Deloria writes about a group of privileged white men that called themselves the New Confederacy of the Iroquois. They dressed up as \“Indians\” for secret ceremonies and the leader wanted everyone to have \“the whole equipage,\” including a \“Chief’s bow, tomahawk and head dress of feathers\” (Deloria 86). Disney’s Pocahontas costume could be described the same way.",
+          "The group transformed Indigenous people into a \“mythic-historical construction of American identity\” (Deloria 92). Disney does the same with Pocahontas as she becomes a romanticized narrative about the country’s origins, purposefully leaving out the kidnapping and dark consequences of colonization.",
+          "The leader of the group, Lewis Henry Morgan claimed that \“nothing that may properly be called the Iroquois can now be found among us\” (Deloria 90). This is the same idea behind Disney’s Pocahontas, which refuses to accept Native people as people in the modern day, only viewing them as artifacts of the past. He said that while he and his friends were going to Iroquois ceremonies and engaging with their culture (Deloria 90-91).",
+        ],
+      },
+      {
+        heading: "Deloria's \"Salvage Ethnography\"",
+        lines: [
+          "Deloria says that \“salvage ethnography,\” is when someone tries to capture a culture they think is \“rapidly and inevitably disappearing\” (Deloria 90). Morgan only described the Iroquois culture as traditional and frozen in the past. Disney does something similar with Pocahontas.",
+          "The movie keeps her one-dimensional personality in 1607 and the Powhatan people living today never appear in the film.  Morgan’s interest in capturing and engaging with Iroquois culture connects to Pocahontas and the dominant society.",
+          "The dominant society expresses interest in Indigenous peoples only when their work aligns with stereotypical or easily palatable representations of Indigeneity. This further commodifies Indigeneity for white settler consumption.",
         ],
       },
     ],
