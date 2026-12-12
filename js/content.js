@@ -86,9 +86,8 @@ const CHECKPOINTS = [
       {
         heading: "Who she was",
         lines: [
-          "She was born around 1596. Her real names were Amonute and Matoaka. \"Pocahontas\" was a childhood nickname.",
-          "Her father, Wahunsenaca, was the paramount chief of the Powhatan, a group of about 30 tribes in what's now eastern Virginia.",
-          "The English called him \"Powhatan\" and called his land Virginia. His people called it Tsenacommacah.",
+          "Born in 1596, her real names were Amonute and Matoaka; \“Pocahontas\” was a childhood nickname.",
+          "Her father was the paramount chief of the Powhatan and his land is now what we know as eastern Virginia.",
         ],
       },
       {
