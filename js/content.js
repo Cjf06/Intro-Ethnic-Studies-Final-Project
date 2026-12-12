@@ -162,19 +162,19 @@ const CHECKPOINTS = [
         ],
       },
       {
-        heading: "Elliott: who decides what's \"authentic\"?",
+        heading: "Alicia Elliott’s memoir \"A Mind Spread Out on the Ground\" and who gets to decide what’s considered \“authentic\”?",
         lines: [
-          "Alicia Elliott is a Tuscarora (Haudenosaunee) writer. In her memoir A Mind Spread Out on the Ground, she explains how white settlers get to decide what a \"real\" Native person looks like.",
-          "She says the dominant society wants Native people to be the \"genuine artifact\" (152).",
-          "An artifact is an object from the past that sits in a museum. It never changes and never speaks for itself.",
+          "Alicia Elliott is a Tuscarora (Haudenosaunee) writer. In her memoir, she explains how white settlers get to decide what a \“real\” or \“authentic\” Native person looks like. Disney did the same thing with Pocahontas. A studio with no Powhatan writers in charge decided how she looked, talked and acted.",
+          "She says the dominant society wants Indigenous people to be the \“genuine artifact\” (Elliott 152). The idea of an \“artifact\” implies that Indigenous people are stagnant objects. This reveals how the dominant white literary community prefers portrayals of Indigeneity that never evolve.",
+          "Also, an \“artifact\” is an object of the past that is often found in museums. Disney’s Pocahontas can be seen as an artifact in this sense. She’s frozen in 1607 and never ages past the film because she is forever sold as the image of a Disney Princess, when in reality there are Powhatan tribes in Virginia today with new identities.",
         ],
       },
       {
         heading: "Elliott's \"Ideal Indian\"",
         lines: [
-          "In her essay \"Not Your Noble Savage,\" Elliott describes the \"Ideal Indian\" (quote below). Settlers like this image because it's harmless. It leaves no room for Native people to claim their land or fight for their rights.",
-          "When Elliott's community claimed its land, people reacted with \"moral outrage on par with drowning kittens\" (152).",
-          "Native people also get treated as \"cultural representatives\" who speak for everyone, even though there are hundreds of separate nations. One Disney character ends up standing in for all of them.",
+          "The dominant society imposes conformity by controlling how Indigenous authors portray their identities. In \“Not Your Noble Savage,\” Elliott argues that the \“Ideal Indian is stoic, in regalia, and asks for nothing\” (Elliott 150), showing how writers like Elliott, who express anger or vulnerability, are punished for defying settler-imposed expectations.",
+          "Settlers like this depiction of Indigeneity, as it doesn’t allow Indigenous peoples to assert sovereignty over their own lands or engage in Indigenous activism. The dominant society views Indigenous people as decorative artifacts from the past.",
+          "Indigenous people are not seen as citizens with political power and their voices are silenced. Disney's Pocahontas conforms to the Ideal Indian as she is calm, talks to animals and a tree and asks for nothing, while the English colonizers take over the land.",
         ],
         quote: { text: "Ideal Indian is stoic, in regalia, and asks for nothing", cite: "Elliott, p. 150" },
       },
