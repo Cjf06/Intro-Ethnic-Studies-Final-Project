@@ -7,15 +7,15 @@ const SUBTITLE = "Final Educational Resource for Ethnic Studies";
 // ---------- Intro screen ----------
 
 const ABOUT = [
-  "Pocahontas was a real Powhatan girl. In 1995 Disney turned her life into a love story.",
-  "Race Disney to the end of the board. Disney starts ahead, because it has the money and the movie theaters.",
+  "In 1995, Disney released the film “Pocahontas.” What many forget is that the film is based on a true story which Disney falsely adapts. This game aims to teach about the representation of Indigenous people and how it has changed over time. Has Disney changed? To answer, we will compare to Disney’s more recent film, “Moana” (2016).",
+  "How to win: Get to the end of the board before Disney can. Note: While you begin at the start of the board, Disney will start ahead to play on its large influence and advantage.",
 ];
 
 const HOW_TO_PLAY = [
-  "Roll, move, and deal with the space you land on.",
-  "Every checkpoint has a short lesson and then a mini-game. Read the lesson, because the questions after it are based on it.",
-  "Question spaces: play it safe or take a risk.",
-  "Counter-story spaces: move ahead now, or save it as a shield to block Disney.",
+  "Roll the die and you will move how many spaces the die lands on.",
+  "Whenever you land on a checkpoint, you will be presented with a short lesson followed by a mini-game that is based on the information shown. Each answer you get correct influences how many spaces Disney has to return to",
+  "Question Spaces will quiz you and allow you to progress on the board. You can either move safely to the next space or take a risk. Mess up and you’ll return a few spaces.",
+  "Counter-Story Spaces give you the opportunity to move a space or save it as a shield to block Disney from moving.",
 ];
 
 const TERMS = [
