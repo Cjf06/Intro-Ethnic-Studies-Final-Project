@@ -118,9 +118,9 @@ const CHECKPOINTS = [
       {
         heading: "Racial Formation (Omi and Winant)",
         lines: [
-          "Sociologists Michael Omi and Howard Winant say race is a way of \"making up people\" (105). Racial categories are created and changed over time.",
-          "This happens from above (government, schools, media) and from below (communities pushing back).",
-          "A Disney movie is a strong force from above.",
+          "Sociologists Michael Omi and Howard Winant describe race as a way of “making up people (Omi and Winant 105)”, this indicates that society creates race and recreates it because over time, it changes. ",
+          "They argue that social identities of marginalized groups are imposed from above and below. From above, dominant institutions or social groups such as governments, schools and media are able to rebuild. From below, marginalized groups are able to define themselves and resist dominant forms of categorization (Omi and Winant 106).",
+          "An example of race-making from above is seen with Disney’s depiction of Pocahontas. Since Disney is a dominant western institution, millions of children all over the world watched Pocahontas and Disney’s representation of Indigeneity is the only representation they will ever know.",
         ],
         quote: { text: "the sociohistorical process by which racial identities are created, lived out, transformed, and destroyed", cite: "Omi & Winant's definition of racial formation, p. 109" },
       },
