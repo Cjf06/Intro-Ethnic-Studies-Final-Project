@@ -298,6 +298,14 @@ const FINAL = {
   title: "The pitch",
   lesson: [
     {
+      heading: "Whose records count?",
+      lines: [
+        "Everything written about Pocahontas at the time came from English men. She never got to tell her own story.",
+        "In \"History on the Lost Coast,\" historian Kathleen Whiteley ran into the same problem studying the Wiyot people of Northern California. Settler records erased Nancy and Matilda Spear, Wiyot women who survived the 1860 Tuluwat Massacre and helped their community survive.",
+        "Whiteley found sources the Wiyot wrote themselves, and they showed these women's strength and the choices they made to survive. That's why counter-stories matter.",
+      ],
+    },
+    {
       heading: "A counter-story",
       lines: [
         "In 1995 the Powhatan Nation said Disney turned down their offers to help make the movie accurate.",
