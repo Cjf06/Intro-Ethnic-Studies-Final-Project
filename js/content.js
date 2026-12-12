@@ -24,11 +24,11 @@ const HOW_TO_PLAY = [
 
 const TERMS = [
   ["Indigenous / Native", "The original peoples of a land."],
-  ["Powhatan: The group of about 30 tribes in eastern Virginia led by Pocahontas's father."],
-  ["Representation: How a group is shown in the media, and who gets to decide."],
-  ["Stereotype: A simplified, one-dimensional and easily repeated image of a group."],
-  ["Authenticity: Whether something is “real.” Who gets to decide what counts as a “real”  Native person?"],
-  ["Sovereignty: A Native Nation’s right to govern itself and its lands."],
+  ["Powhatan", "The group of about 30 tribes in eastern Virginia led by Pocahontas's father."],
+  ["Representation", "How a group is shown in the media, and who gets to decide."],
+  ["Stereotype", "A simplified, one-dimensional and easily repeated image of a group."],
+  ["Authenticity", "Whether something is “real.” Who gets to decide what counts as a “real”  Native person?"],
+  ["Sovereignty", "A Native Nation’s right to govern itself and its lands."],
 ];
 
 // ---------- Board ----------
@@ -81,7 +81,7 @@ const IDEAS = {
 
 const CHECKPOINTS = [
   {
-    title: "The real Pocahontas",
+    title: "The Real Pocahontas",
     lesson: [
       {
         heading: "Who she was",
@@ -93,30 +93,30 @@ const CHECKPOINTS = [
       {
         heading: "1607: The English arrive",
         lines: [
-          "In 1607, about 100 English colonists built Jamestown on Powhatan land. Pocahontas was about 10 or 11.",
-          "Later that year, colonist John Smith was captured. He later claimed Pocahontas threw herself over him to save his life.",
-          "Historian Camilla Townsend doubts it happened the way he told it. Smith only told the story years later, after she was famous.",
+          "In 1607, around 100 English colonists built Jamestown on Powhatan land in 1607.",
+          "That same winter, John Smith was captured and years later, he said Pocahontas threw herself over him to save his life.",
+          "The story of Pocahontas only became widespread after her death and there was no one to refute John Smith’s claims.",
         ],
       },
       {
         heading: "1613 to 1617: What the movie leaves out",
         lines: [
-          "1613: The English kidnapped Pocahontas and held her for ransom.",
-          "While she was held, she converted to Christianity, was renamed Rebecca, and in 1614 married colonist John Rolfe.",
-          "1616: She was taken to England to show investors that the colony was \"civilizing\" Native people.",
-          "1617: As she was about to sail home, she got sick and died in England. She was about 21.",
+          "In 1613, Pocahontas would be kidnapped by the English and held for ransom.",
+          "During this time, she would convert to Christianity and be renamed as Rebecca.",
+          "In 1614, she would marry colonist John Rolfe.",
+          "In 1616, she would be taken to England as proof to investors that the colony were assimilating Native people to be \“civilized.\”",
         ],
       },
       {
         heading: "Why make this movie in 1995?",
         lines: [
-          "1992 was the 500th anniversary of Columbus landing in the Americas. Native groups protested the celebrations.",
-          "That year, Berkeley became the first U.S. city to replace Columbus Day with Indigenous Peoples Day.",
-          "Disney wanted a heroine for the moment: diverse, peaceful, and not too critical of how America started.",
+          "The year 1992 marked the 500th anniversary of Christopher Columbus’ arrival to the Americas, a celebration which Native groups protested.",
+          "In the same year, Berkeley became the first city in the United States to replace Columbs Day with Indigenous Peoples Day.",
+          "Because of this event, Disney wanted to make a heroine that was diverse, peaceful, and not too critical of America’s \“origins.\”",
         ],
       },
       {
-        heading: "Racial formation",
+        heading: "Racial Formation (Omi and Winant)",
         lines: [
           "Sociologists Michael Omi and Howard Winant say race is a way of \"making up people\" (105). Racial categories are created and changed over time.",
           "This happens from above (government, schools, media) and from below (communities pushing back).",
