@@ -226,6 +226,22 @@ const CHECKPOINTS = [
           "The kidnapping, her conversion, and her death at 21 are all left out.",
         ],
       },
+      {
+        heading: "Connection to \"Playing Indian\"",
+        lines: [
+          "In Playing Indian, historian Philip Deloria writes about a group of privileged white men that called themselves the New Confederacy of the Iroquois. They dressed up as \“Indians\” for secret ceremonies and the leader wanted everyone to have \“the whole equipage,\” including a \“Chief’s bow, tomahawk and head dress of feathers\” (Deloria 86). Disney’s Pocahontas costume could be described the same way.",
+          "The group transformed Indigenous people into a \“mythic-historical construction of American identity\” (Deloria 92). Disney does the same with Pocahontas as she becomes a romanticized narrative about the country’s origins, purposefully leaving out the kidnapping and dark consequences of colonization.",
+          "The leader of the group, Lewis Henry Morgan claimed that \“nothing that may properly be called the Iroquois can now be found among us\” (Deloria 90). This is the same idea behind Disney’s Pocahontas, which refuses to accept Native people as people in the modern day, only viewing them as artifacts of the past. He said that while he and his friends were going to Iroquois ceremonies and engaging with their culture (Deloria 90-91).",
+        ],
+      },
+      {
+        heading: "Deloria's \"Salvage Ethnography\"",
+        lines: [
+          "Deloria says that \“salvage ethnography,\” is when someone tries to capture a culture they think is \“rapidly and inevitably disappearing\” (Deloria 90). Morgan only described the Iroquois culture as traditional and frozen in the past. Disney does something similar with Pocahontas.",
+          "The movie keeps her one-dimensional personality in 1607 and the Powhatan people living today never appear in the film.  Morgan’s interest in capturing and engaging with Iroquois culture connects to Pocahontas and the dominant society.",
+          "The dominant society expresses interest in Indigenous peoples only when their work aligns with stereotypical or easily palatable representations of Indigeneity. This further commodifies Indigeneity for white settler consumption.",
+        ],
+      },
     ],
     gameName: "Connections",
     gameIntro: "Sort the 16 words into 4 groups of 4. The groups are: Elliott's Ideal Indian, only in the movie, what really happened, and writers from this game. You get 4 mistakes.",
@@ -254,22 +270,6 @@ const CHECKPOINTS = [
           "1998: Disney put out a sequel, Pocahontas II: Journey to a New World, where she goes to England and falls for John Rolfe.",
           "She became part of the Disney Princess brand and was sold as dolls, costumes, and theme park characters.",
           "Historian Philip Deloria calls this \"playing Indian\": non-Native people using Native identity for fun, identity, or money.",
-        ],
-      },
-      {
-        heading: "Connection to \"Playing Indian\"",
-        lines: [
-          "In Playing Indian, historian Philip Deloria writes about a group of privileged white men that called themselves the New Confederacy of the Iroquois. They dressed up as \“Indians\” for secret ceremonies and the leader wanted everyone to have \“the whole equipage,\” including a \“Chief’s bow, tomahawk and head dress of feathers\” (Deloria 86). Disney’s Pocahontas costume could be described the same way.",
-          "The group transformed Indigenous people into a \“mythic-historical construction of American identity\” (Deloria 92). Disney does the same with Pocahontas as she becomes a romanticized narrative about the country’s origins, purposefully leaving out the kidnapping and dark consequences of colonization.",
-          "The leader of the group, Lewis Henry Morgan claimed that \“nothing that may properly be called the Iroquois can now be found among us\” (Deloria 90). This is the same idea behind Disney’s Pocahontas, which refuses to accept Native people as people in the modern day, only viewing them as artifacts of the past. He said that while he and his friends were going to Iroquois ceremonies and engaging with their culture (Deloria 90-91).",
-        ],
-      },
-      {
-        heading: "Deloria's \"Salvage Ethnography\"",
-        lines: [
-          "Deloria says that \“salvage ethnography,\” is when someone tries to capture a culture they think is \“rapidly and inevitably disappearing\” (Deloria 90). Morgan only described the Iroquois culture as traditional and frozen in the past. Disney does something similar with Pocahontas.",
-          "The movie keeps her one-dimensional personality in 1607 and the Powhatan people living today never appear in the film.  Morgan’s interest in capturing and engaging with Iroquois culture connects to Pocahontas and the dominant society.",
-          "The dominant society expresses interest in Indigenous peoples only when their work aligns with stereotypical or easily palatable representations of Indigeneity. This further commodifies Indigeneity for white settler consumption.",
         ],
       },
       {
