@@ -23,12 +23,12 @@ const HOW_TO_PLAY = [
 ];
 
 const TERMS = [
-  "Indigenous / Native: The original peoples of a land.",
-  "Powhatan: The group of about 30 tribes in eastern Virginia led by Pocahontas's father.",
-  "Representation: How a group is shown in the media, and who gets to decide.",
-  "Stereotype: A simplified, one-dimensional and easily repeated image of a group.",
-  "Authenticity: Whether something is “real.” Who gets to decide what counts as a “real”  Native person?",
-  "Sovereignty: A Native Nation’s right to govern itself and its lands.",
+  ["Indigenous / Native: The original peoples of a land."],
+  ["Powhatan: The group of about 30 tribes in eastern Virginia led by Pocahontas's father."],
+  ["Representation: How a group is shown in the media, and who gets to decide."],
+  ["Stereotype: A simplified, one-dimensional and easily repeated image of a group."],
+  ["Authenticity: Whether something is “real.” Who gets to decide what counts as a “real”  Native person?"],
+  ["Sovereignty: A Native Nation’s right to govern itself and its lands."],
 ];
 
 // ---------- Board ----------
