@@ -300,9 +300,9 @@ const FINAL = {
     {
       heading: "Whose records count?",
       lines: [
-        "Everything written about Pocahontas at the time came from English men. She never got to tell her own story.",
-        "In \"History on the Lost Coast,\" historian Kathleen Whiteley ran into the same problem studying the Wiyot people of Northern California. Settler records erased Nancy and Matilda Spear, Wiyot women who survived the 1860 Tuluwat Massacre and helped their community survive.",
-        "Whiteley found sources the Wiyot wrote themselves, and they showed these women's strength and the choices they made to survive. That's why counter-stories matter.",
+        "Everything the dominant society knows about Pocahontas was written down by English men. She was never able to write her own story, as Smith started crafting a narrative that couldn’t be refuted after her death.",
+        "Historian Kathleen Whiteley dealt with a similar struggle when she was studying the Wiyot people of Northern California. In \“History on the Lost Coast\”, Kathleen Whiteley focuses on how the survivors of the Tuluwat Massacre, Wiyot women Nancy and Matilda Spear, helped their community survive in the face of settler-led violence. Despite surviving the 1860 massacre, these women were erased from historical records. This was because in the historical records written by white settlers, Native people were unable to represent themselves.",
+        "Whiteley searched for sources Wiyot people wrote themselves. After understanding their perspective, Whiteley was able to see these Wiyot women's resilience and the choices they made for survival.",
       ],
     },
     {
