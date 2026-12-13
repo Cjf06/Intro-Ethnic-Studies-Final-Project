@@ -348,42 +348,42 @@ const FINAL = {
     {
       heading: "A counter-story",
       lines: [
-        "In 1995 the Powhatan Nation said Disney turned down their offers to help make the movie accurate.",
-        "The Mattaponi, one of the Powhatan tribes, kept their own oral history of Pocahontas, passed down for generations.",
-        "In 2007 it was published as The True Story of Pocahontas: The Other Side of History, by Linwood \"Little Bear\" Custalow and Angela \"Silver Star\" Daniel.",
+        "In 1995 the Powhatan Nation offered Disney to help make the film of Pocahontas be more accurate but Disney declined.",
+        "An oral history of Pocahontas was passed down for generations by the Mattaponi, one of the Powhatan tribes.",
+        "This would be published in 2007, titled as \"The True Story of Pocahontas: The Other Side of History,\" by Linwood \"Little Bear\" Custalow and Angela \"Silver Star\" Daniel.",
       ],
     },
     {
       heading: "Can Disney get it right?",
       lines: [
-        "Disney has improved: Native and Pacific Islander actors, cultural advisers, and stronger heroines.",
-        "But Disney still decides what story gets told, who tells it, and who makes money from it.",
-        "Our argument: what's on screen has changed more than who holds the power.",
+        "Throughout the years, Disney has been working to improve on representing indigenous people properly. This has come in forms like hiring Native and Pacific Islander actors, asking cultural advisors for help, and emphasizing stronger heroines and shifting away from the princess archetype.",
+        "However, it should be noted that Disney still makes decisions of who's story gets told, how it gets told, and who gets to profit from such.",
+        "We argue that while representation on screen has improved, Disney has not changed as much in comparison.",
       ],
     },
   ],
-  pitchIntro: "Disney wants to remake Pocahontas. Pick the right key idea card for each part of your pitch. Each right card moves Disney back 2.",
+  pitchIntro: "Pretend that Disney wants to remake Pocahontas and need advice. Select the correct key idea card that relates to each bit of advice.",
   pitch: [
-    { q: "\"Start with what really happened, not the romance.\"", answer: "record" },
-    { q: "\"Let her be a real person with her own wants, not a calm symbol of nature.\"", answer: "ideal" },
+    { q: "\"Start with what really happened instead of the overly romanticized narrative John Smith decided to spin.\"", answer: "record" },
+    { q: "\"Let her be a real person with her own wants.\"", answer: "ideal" },
     { q: "\"No costumes and toys of her culture.\"", answer: "playing" },
-    { q: "\"Powhatan people get the final say, not just a chance to give notes.\"", answer: "control" },
+    { q: "\"Powhatan people should get the final say.\"", answer: "control" },
     { q: "\"Remember that this movie will shape how millions of kids think about Native people.\"", answer: "formation" },
   ],
-  win: "You beat Disney to the end. In real life, Disney's head start is a lot bigger than 10 spaces.",
-  lose: "Disney got there first. That's usually how it goes: Disney's version reaches more people than the real history.",
+  win: "Congrats, you beat Disney to the end of the board! Unfortunately, Disney has a head start that is way bigger than just 10 spaces in the real world.",
+  lose: "Good try but Disney got to the end first. In the real world, this happens too with false adaptations of stories spreading more than the real history.",
   choice: {
     q: "Last question: who should tell Pocahontas's story?",
     options: [
-      { text: "Disney, with better advisers", reply: "Better advice helps, but Disney would still have the final say." },
-      { text: "Nobody. Leave it alone.", reply: "The 1995 version is already everywhere. Staying quiet leaves it as the main story." },
-      { text: "Powhatan people themselves", reply: "That's our answer. The Mattaponi already published their own version in 2007." },
+      { text: "Disney but with better advisors", reply: "While better advice can help in telling the story, Disney has the final say which can still result in falsely adapting it." },
+      { text: "Nobody as the story should be left alone.", reply: "By leaving the story alone, it leaves the 1995 film as the sole story, hiding the real history." },
+      { text: "The Powhatan people should be the ones", reply: "We believe this is the best option, seeing how the Mattaponi had already published their own version in 2007." },
     ],
   },
   closing: [
-    "Disney's Native characters look better than they did in 1995.",
-    "But Disney still decides the story, and still profits from it.",
-    "Next time you watch a movie about real people, ask: Who made this? Who profits?",
+    "Disney has come a long way since 1995 but there is still more work that needs to be done.",
+    "We must recognize that no matter what Disney does, they are who decides on the story and earns profits.",
+    "We leave you with these questions to think about for the next time you watch an adaptation of real stories or people: How accurate is this? Is the real story being told or just a false narrative? Who made this and who gets to profit from this?",
   ],
 };
 
@@ -396,64 +396,64 @@ const CARDS = [
   {
     questions: [
       { q: "What did the Powhatan call their land?", options: ["Virginia", "Tsenacommacah", "Jamestown", "Wahunsenaca"], answer: 1 },
-      { q: "Why was Pocahontas taken to England in 1616?", options: ["To marry John Smith", "To show investors the colony was \"civilizing\" Native people", "To meet the king for a peace treaty", "To go to school"], answer: 1 },
-      { q: "When did John Smith tell the story of Pocahontas saving him?", options: ["The day it happened", "Years later, after she was famous", "He never told it", "In a letter to her father"], answer: 1 },
+      { q: "Why was Pocahontas taken to England in 1616?", options: ["To marry John Smith", "To show proof that the colony was \"civilizing\" Native people", "To meet the king for a peace treaty", "To go to school"], answer: 1 },
+      { q: "When did John Smith tell the story of Pocahontas saving him?", options: ["The day it happened", "Years later", "He never told it", "In a letter to her father"], answer: 1 },
       { q: "How old was Pocahontas when she died?", options: ["About 11", "About 21", "About 35", "About 60"], answer: 1 },
     ],
     disney: [
       { title: "Opening weekend", text: "Pocahontas hits theaters in June 1995.", move: 3 },
-      { title: "Two Oscars", text: "The movie wins Oscars for its music and for the song \"Colors of the Wind.\"", move: 2 },
+      { title: "Two Oscars", text: "The film won Oscars for its music and the song \"Colors of the Wind.\"", move: 2 },
     ],
     counter: [
-      { title: "The Powhatan Nation speaks", text: "Chief Roy Crazy Horse says Disney turned down the Powhatan Nation's offers to help.", move: 2 },
-      { title: "Smith's story changed", text: "John Smith's first account of his capture doesn't mention Pocahontas saving him at all.", move: 2 },
+      { title: "The Powhatan Nation speaks", text: "Chief Roy Crazy Horse says that Disney turned down the Powhatan Nation's offers to help make the film.", move: 2 },
+      { title: "Smith's story changed", text: "John Smith's original account of his capture did not mention Pocahontas saving him.", move: 2 },
     ],
     ideas: [
-      { q: "Millions of kids learn what \"Native American\" means from one Disney movie. Which idea?", answer: "formation" },
-      { q: "A tourist says Pocahontas and Smith were a real couple. Which idea proves them wrong?", answer: "record" },
+      { q: "Millions of kids learn what \"Native American\" means from one Disney movie. What idea is related to this?", answer: "formation" },
+      { q: "Someone claims that Pocahontas and Smith were a real couple. Which idea proves this statement wrong?", answer: "record" },
     ],
   },
   // after checkpoint 2
   {
     questions: [
-      { q: "Why is it a problem that both sides sing \"Savages\" at each other?", options: ["It's too violent for kids", "It makes the invasion look like both sides were equally to blame", "It's historically accurate", "It makes the English look bad"], answer: 1 },
-      { q: "What is Rayna Green's \"Princess\" stereotype?", options: ["A Native woman who is \"good\" because she helps a white man", "A Native woman who becomes a queen", "Any Disney princess", "A Native woman who fights the English"], answer: 0 },
-      { q: "According to Elliott, why do settlers like the Ideal Indian?", options: ["It's historically accurate", "It doesn't ask for land or rights", "Native people came up with it", "It comes from a famous movie"], answer: 1 },
-      { q: "Who is Grandmother Willow?", options: ["Pocahontas's real grandmother", "A talking tree made up for the movie", "A Powhatan leader", "John Smith's mother"], answer: 1 },
+      { q: "Why is it an issue that both sides sing \"Savages\" at each other?", options: ["It's too violent for kids", "It makes the invasion appear as if both sides were equally to blame", "It's historically accurate", "It makes the English look bad"], answer: 1 },
+      { q: "What is Rayna Green's \"Princess\" stereotype refer to?", options: ["A Native woman who is \"good\" because she helps a white man", "A Native woman who becomes a queen", "Any Disney princess", "A Native woman who fights the English"], answer: 0 },
+      { q: "According to Elliott, why do settlers like the \"Ideal Indian?\"", options: ["It's historically accurate", "It does not ask for land or rights", "Native people came up with it", "It comes from a famous movie"], answer: 1 },
+      { q: "Who is Grandmother Willow?", options: ["Pocahontas's real grandmother", "A talking tree made up for the film", "A Powhatan leader", "John Smith's mother"], answer: 1 },
     ],
     disney: [
-      { title: "Pocahontas II", text: "A 1998 sequel sends her to England with John Rolfe.", move: 2 },
+      { title: "Pocahontas II", text: "A 1998 sequel that sends her to England and falls in love with John Rolfe.", move: 2 },
       { title: "Disney Princess", text: "She joins the Disney Princess lineup.", move: 3 },
-      { title: "Halloween", text: "Pocahontas costumes fill the stores.", move: 2 },
+      { title: "Halloween", text: "Pocahontas costumes enter stores.", move: 2 },
     ],
     counter: [
-      { title: "\"The Pocahontas Perplex\"", text: "Rayna Green called out the Princess stereotype in 1975, twenty years before the movie.", move: 2 },
+      { title: "\"The Pocahontas Perplex\"", text: "Rayna Green brought awareness of the Princess stereotype in 1975, twenty years before the movie was made.", move: 2 },
     ],
     ideas: [
-      { q: "A Native character is wise, peaceful, and never asks for anything. Which idea?", answer: "ideal" },
-      { q: "A studio with no Powhatan writers decides how Powhatan people talk and act. Which idea?", answer: "other" },
+      { q: "A Native character is depicted as wise, peaceful, and never asking for anything. Which idea does this relate to?", answer: "ideal" },
+      { q: "A studio with no Powhatan writers decide how Powhatan people are depicted. Which idea does this relate to?", answer: "other" },
     ],
   },
   // after checkpoint 3
   {
     questions: [
-      { q: "What was the Oceanic Story Trust?", options: ["Pacific Islander experts who gave feedback on Moana", "The company that made Moana", "A charity paid for by Moana", "Moana's voice cast"], answer: 0 },
-      { q: "According to Yoshinaga, what did Disney keep control of on Moana?", options: ["Only the music", "The script, final decisions, and profits", "Nothing, the experts were in charge", "Only the toys"], answer: 1 },
-      { q: "Why did Disney pull the Maui costume?", options: ["It didn't sell", "Pacific Islanders called it brownface", "It cost too much to make", "Maui got cut from the movie"], answer: 1 },
-      { q: "What does Deloria mean by \"playing Indian\"?", options: ["Native actors in movies", "Non-Native people using Native identity for fun or profit", "A kids' game", "Native people dancing at powwows"], answer: 1 },
+      { q: "What was the Oceanic Story Trust?", options: ["Pacific Islander consultants who provided feedback in the making of Moana", "The company that made Moana", "A charity paid for by Moana", "Moana's voice cast"], answer: 0 },
+      { q: "According to Yoshinaga, what did Disney have control of on Moana?", options: ["The music", "The final decisions, including script and profits", "Nothing as the Oceanic Story Trust were in charge", "Only toys"], answer: 1 },
+      { q: "Why did Disney pull the Maui costume?", options: ["It wasn't making sales", "Pacific Islanders called it \"brown face\"", "It cost too much to make", "Maui was cut from the movie"], answer: 1 },
+      { q: "What did Deloria mean by \"playing Indian\"?", options: ["Native actors in movies", "Non-Native people using Native identities for entertainment or profit", "A kids' game", "Native people dancing at powwows"], answer: 1 },
     ],
     disney: [
-      { title: "Moana", text: "A 2016 hit around the world.", move: 3 },
-      { title: "Moana 2", text: "The 2024 sequel passes $1 billion.", move: 3 },
-      { title: "The remake", text: "Live-action Moana hits theaters in 2026.", move: 2 },
+      { title: "Moana", text: "Released in 2016 and is a major success.", move: 3 },
+      { title: "Moana 2", text: "The 2024 sequel passes $1 billion at the box office.", move: 3 },
+      { title: "Moana (2026)", text: "Live-action Moana releases in theaters, 10 years after the original.", move: 2 },
     ],
     counter: [
-      { title: "The Mattaponi version", text: "In 2007 the Mattaponi, one of the Powhatan tribes, publish their own history of Pocahontas.", move: 2 },
-      { title: "Pacific Islanders push back", text: "People call the Maui costume brownface, and Disney pulls it.", move: 2 },
+      { title: "The Mattaponi version", text: "One of the Powhatan tribes, the Mattaponi, would publish their own history of Pocahontas in 2007.", move: 2 },
+      { title: "Pacific Islanders against Disney", text: "People call out the Maui costume for being \"brown face\" so Disney pulls it.", move: 2 },
     ],
     ideas: [
-      { q: "A store sells a \"Native princess\" Halloween costume. Which idea?", answer: "playing" },
-      { q: "Experts gave notes, but the studio made the final call. Which idea?", answer: "control" },
+      { q: "A store sells a Halloween costume of a \"Native princess.\" Which idea does this relate to?", answer: "playing" },
+      { q: "Experts and consultants provide notes and feedback but the studio still made the final call. Which idea does this relate to?", answer: "control" },
     ],
   },
 ];
