@@ -228,32 +228,32 @@ const CHECKPOINTS = [
       },
     ],
     gameName: "Connections",
-    gameIntro: "Sort the 16 words into 4 groups of 4. The groups are: Elliott's Ideal Indian, only in the movie, what really happened, and writers from this game. You get 4 mistakes.",
+    gameIntro: "Sort the 16 terms into 4 groups of 4 within 4 tries. As a hint of what to  look out for, these are the groups: Elliott's Ideal Indian, Only happens in the movie, What really happened, and Writers listed in this game.",
     game: {
       type: "connections",
       mistakes: 4,
       groups: [
         { name: "Elliott's Ideal Indian", words: ["Calm", "Close to nature", "Traditional clothes", "Asks for nothing"] },
-        { name: "Only in the movie", words: ["Talking tree", "Grown woman", "Smith gets shot", "Falls in love"] },
+        { name: "Only happens in the movie", words: ["Talking tree", "Grown woman", "Smith gets shot", "Falls in love"] },
         { name: "What really happened", words: ["Kidnapped", "Renamed Rebecca", "Taken to England", "Died at 21"] },
-        { name: "Writers from this game", words: ["Elliott", "Said", "Green", "Townsend"] },
+        { name: "Writers listed in this game", words: ["Elliott", "Said", "Green", "Omi & Winant"] },
       ],
     },
     takeaway: [
-      "Disney's Pocahontas is the Ideal Indian and Green's \"Princess\" at the same time.",
+      "Disney's adaptation of Pocahontas highlights concepts like the Ideal Indian and Green's \"Princess.\"",
     ],
     ideas: ["ideal", "other"],
   },
 
   {
-    title: "After the movie, and Moana",
+    title: "Following the film and Moana decades later",
     lesson: [
       {
         heading: "Selling Pocahontas",
         lines: [
-          "1998: Disney put out a sequel, Pocahontas II: Journey to a New World, where she goes to England and falls for John Rolfe.",
-          "She became part of the Disney Princess brand and was sold as dolls, costumes, and theme park characters.",
-          "Historian Philip Deloria calls this \"playing Indian\": non-Native people using Native identity for fun, identity, or money.",
+          "In 1998, Disney would release the sequel titled Pocahontas II: Journey to a New World, which somewhat adapts her going to England and falling in love with John Rolfe.",
+          "Pocahontas would join Disney's brand of princesses, resulting in the selling of dolls and costumes.",
+          "Historian Philip Deloria introduces the idea of \"playing Indian,\" which is defined as the action of non-Native people using Native identities for entertainment or financial gain.",
         ],
       },
       {
@@ -275,7 +275,7 @@ const CHECKPOINTS = [
       {
         heading: "Moana (2016)",
         lines: [
-          "Twenty years later, Disney made Moana, about a girl from the Pacific Islands.",
+          "About Twenty years",
           "This time Disney formed the Oceanic Story Trust, a group of Pacific Islander experts who gave feedback on the movie.",
           "Most of the voice cast was Pacific Islander, and Moana is a leader who goes after what she wants.",
         ],
